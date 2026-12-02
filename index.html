@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historias 24h</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Historias</h1>
+
+    <!-- lista de historias -->
+    <div class="barra">
+        <button id="btnMas" class="btn-mas">+</button>
+        <div id="lista" class="lista"></div>
+    </div>
+
+    <!-- input escondido para subir la imagen -->
+    <input type="file" id="archivo" accept="image/*" class="oculto">
+
+    <p class="nota">Las historias se borran solas despues de 24 horas.</p>
+
+    <!-- visor de la historia -->
+    <div id="visor" class="visor oculto">
+        <div id="barras" class="barras"></div>
+        <button id="btnCerrar" class="btn-cerrar">✕</button>
+        <img id="imagen" src="" alt="historia">
+        <div id="zonaIzq" class="zona izq"></div>
+        <div id="zonaDer" class="zona der"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
